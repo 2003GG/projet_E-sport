@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <link rel="stylesheet" href="style.css">
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div>
+          <div class="section-head">
+            <h2 id="contact-title">Contact</h2>
+            <p>Une question, une proposition de partenariat ? Écrivez-nous.</p>
+          </div>
+          <form action="#" method="post" aria-describedby="contact-help">
+            <div class="form-row">
+              <div>
+                <label for="name">Nom</label>
+                <input id="name" name="name" type="text" placeholder="Votre nom" required />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="vous@exemple.com" required />
+              </div>
+            </div>
+            <div>
+              <label for="topic">Sujet</label>
+              <select id="topic" name="topic">
+                <option>Support</option>
+                <option>Partenariat</option>
+                <option>Organisation tournoi</option>
+              </select>
+            </div>
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Votre message…" required></textarea>
+            </div>
+            <p id="contact-help" class="sr-only">Ce formulaire est une démo statique, pas d'envoi.</p>
+            <div>
+              <button class="btn primary" type="submit" aria-disabled="true">Envoyer</button>
+              <span class="muted" style="margin-left:0.5rem;">(démo — sans traitement)</span>
+            </div>
+          </form>
+        </div>
+        <aside class="card" aria-label="Informations de contact">
+          <h3>Informations</h3>
+          <p class="muted">ProGaming Arena<br/>1, rue de l'Arène — 75000 Paris</p>
+          <p class="muted">contact@progaming-arena.gg<br/>+33 1 23 45 67 89</p>
+          <p>
+            <span class="badge">Support 9h–18h CET</span>
+          </p>
+        </aside>
+      </div>
+      
+    </section>
+    
+</body>
+</html>
