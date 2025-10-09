@@ -258,7 +258,7 @@
       .footer-inner {
         display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: center; padding: 1.25rem 0;
       }
-      .footer-links { display: flex; gap: 1rem; color: var(--muted); }
+      .footer-links { display: flex; gap: 1rem; color: var(--muted); width: 20px;height: 20px;font-size: 20px;}
 
       /* Utilities */
       .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); border: 0; }
@@ -280,4 +280,5 @@
         .contact { grid-template-columns: 1fr; }
         .form-row { grid-template-columns: 1fr; }
       }
+      
    
