@@ -133,7 +133,7 @@
         background: linear-gradient(180deg, rgba(21, 27, 41, 0.7), rgba(18, 23, 34, 0.9));
         border: 1px solid var(--outline);
         border-radius: var(--radius);
-        padding: 1rem;
+        padding: 0rem;
         box-shadow: var(--shadow);
       }
       .hero-media {
@@ -143,6 +143,7 @@
         border: 1px solid var(--outline);
         position: relative;
         overflow: hidden;
+        box-shadow: 10px 10px 10px rgb(20, 23, 63);
       }
       .hero-media::after {
         content: "E-SPORT";
