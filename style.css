@@ -6,17 +6,17 @@
       */
 
       :root {
-        --bg: #129a3a;
-        --panel: #9de6b9;
-        --panel-2: #ffb08e;
-        --text: #2671d3;
-        --muted: #214b74;
-        --brand: #2f3448;
-        --brand-2: #2d9696;
+        --bg: #0b0e13;
+        --panel: #121722;
+        --panel-2: #151b29;
+        --text: #e6edf6;
+        --muted: #9bb0c9;
+        --brand: #6c8dff;
+        --brand-2: #7af0ff;
         --accent: #18d26e;
         --danger: #ff6b6b;
         --warning: #ffc857;
-        --outline: #03216e;
+        --outline: #2a3550;
         --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
         --radius: 14px;
         --radius-sm: 10px;
@@ -25,7 +25,7 @@
 
       html, body {
         height: 100%;
-        background: linear-gradient(180deg, #6082bc 0%, #4762a5 100%);
+        background: linear-gradient(180deg, #0b0e13 0%, #0e1320 100%);
         color: var(--text);
         font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
         line-height: 1.5;
