@@ -18,8 +18,10 @@ on devise le code par des elements principal de code:
     divise les elements des pages (header , section , nav , footer). est apres Nous personnalisons les elements a quelques HTML fiches .
     par examples (index.html /tournois.html / actualites.html / equipes.html / contact.html)
 
-## 4. lions les fiches
+## 4. Lions les fiches
 nous les lions des fiches de HTML a la fiche de de CSS . en utilise ( <link rel="stylesheet" href="style.css">) a la partie de head a la fiche pour detecte les changement de l'interface dans les pages web par example (color / backround / size of text / typef of text ....).
 
-## 5. personalisation des elements 
-Nous personnalisons les elements principal de chaque HTML fiche 
+## 5. Personalisation des elements 
+Nous personnalisons les elements principal de chaque HTML fiche (header / section/ nav / main / footer) pour divise les pages
+
+## 6. Les liens  
