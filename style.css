@@ -24,7 +24,9 @@
         color: var(--text);
         font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
         line-height: 1.5;
+ 
       }
+      
 
       * { box-sizing: border-box; }
 
@@ -280,5 +282,7 @@
         .contact { grid-template-columns: 1fr; }
         .form-row { grid-template-columns: 1fr; }
       }
+      /* fro, the bootstrap */
+
       
    
