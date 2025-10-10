@@ -25,4 +25,4 @@ nous les lions des fiches de HTML a la fiche de de CSS . en utilise ( <link rel=
 Nous personnalisons les elements principal de chaque HTML fiche (header / section/ nav / main / footer) pour divise les pages
 
 # 6. Les liens  
-en connect les liens avec les button des page .(Actualites / Acceille / Equipe / tournois /contact ) 
+en connect les liens avec les button des page .(Actualites / Acceille / Equipe / tournois /contact) .
